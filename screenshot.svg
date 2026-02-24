@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <!-- Background -->
+  <rect width="640" height="400" fill="#F8FAFC"/>
+
+  <!-- Browser chrome -->
+  <rect width="640" height="36" fill="#E2E8F0"/>
+  <circle cx="16" cy="18" r="6" fill="#EF4444"/>
+  <circle cx="36" cy="18" r="6" fill="#F59E0B"/>
+  <circle cx="56" cy="18" r="6" fill="#22C55E"/>
+  <rect x="80" y="8" width="480" height="20" rx="4" fill="white"/>
+  <text x="320" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#94A3B8">confluence.example.com/pages/editpage.action</text>
+
+  <!-- Confluence toolbar mockup -->
+  <rect y="36" width="640" height="32" fill="#DEEBFF"/>
+  <text x="16" y="57" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#172B4D">Edit Page</text>
+  <text x="100" y="57" font-family="Arial, sans-serif" font-size="11" fill="#44546F">B</text>
+  <text x="120" y="57" font-family="Arial, sans-serif" font-size="11" font-style="italic" fill="#44546F">I</text>
+  <text x="140" y="57" font-family="Arial, sans-serif" font-size="11" fill="#44546F">U</text>
+  <text x="165" y="57" font-family="Arial, sans-serif" font-size="11" fill="#44546F">| H1 H2 H3 |</text>
+  <text x="260" y="57" font-family="Arial, sans-serif" font-size="11" fill="#44546F">Table</text>
+  <text x="300" y="57" font-family="Arial, sans-serif" font-size="11" fill="#44546F">Link</text>
+  <text x="340" y="57" font-family="Arial, sans-serif" font-size="11" fill="#44546F">Image</text>
+
+  <!-- Editor area -->
+  <rect y="68" width="640" height="332" fill="white"/>
+
+  <!-- Content lines (simulating a large page) -->
+  <text x="24" y="96" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#172B4D">Project Requirements Document</text>
+  <rect x="24" y="108" width="400" height="10" rx="2" fill="#DFE1E6"/>
+  <rect x="24" y="124" width="360" height="10" rx="2" fill="#DFE1E6"/>
+  <rect x="24" y="140" width="420" height="10" rx="2" fill="#DFE1E6"/>
+  <rect x="24" y="156" width="300" height="10" rx="2" fill="#DFE1E6"/>
+  <text x="24" y="186" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#172B4D">Section 2: Technical Details</text>
+  <rect x="24" y="196" width="380" height="10" rx="2" fill="#DFE1E6"/>
+  <rect x="24" y="212" width="440" height="10" rx="2" fill="#DFE1E6"/>
+  <rect x="24" y="228" width="350" height="10" rx="2" fill="#DFE1E6"/>
+
+  <!-- Table mockup -->
+  <rect x="24" y="248" width="400" height="20" fill="#F4F5F7" stroke="#DFE1E6"/>
+  <rect x="24" y="268" width="400" height="16" fill="white" stroke="#DFE1E6"/>
+  <rect x="24" y="284" width="400" height="16" fill="white" stroke="#DFE1E6"/>
+  <rect x="24" y="300" width="400" height="16" fill="white" stroke="#DFE1E6"/>
+  <line x1="124" y1="248" x2="124" y2="316" stroke="#DFE1E6"/>
+  <line x1="224" y1="248" x2="224" y2="316" stroke="#DFE1E6"/>
+  <line x1="324" y1="248" x2="324" y2="316" stroke="#DFE1E6"/>
+
+  <!-- Cursor blinking in place (showing it stays put) -->
+  <line x1="200" y1="270" x2="200" y2="282" stroke="#2563EB" stroke-width="2"/>
+
+  <!-- BEFORE section (crossed out, left side) -->
+  <g transform="translate(460, 100)">
+    <rect width="160" height="120" rx="8" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.5"/>
+    <text x="80" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#DC2626">BEFORE</text>
+    <!-- Mini page with arrow jumping up -->
+    <rect x="20" y="32" width="120" height="60" rx="3" fill="white" stroke="#DFE1E6"/>
+    <rect x="28" y="40" width="60" height="4" rx="1" fill="#DFE1E6"/>
+    <rect x="28" y="48" width="50" height="4" rx="1" fill="#DFE1E6"/>
+    <rect x="28" y="56" width="70" height="4" rx="1" fill="#DFE1E6"/>
+    <rect x="28" y="64" width="40" height="4" rx="1" fill="#DFE1E6"/>
+    <rect x="28" y="72" width="55" height="4" rx="1" fill="#DFE1E6"/>
+    <rect x="28" y="80" width="65" height="4" rx="1" fill="#DFE1E6"/>
+    <!-- Click point at bottom -->
+    <circle cx="100" cy="80" r="6" fill="#EF4444" opacity="0.3"/>
+    <text x="100" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#DC2626">click</text>
+    <!-- Arrow jumping to top -->
+    <path d="M100 74 C105 55 95 45 80 38" fill="none" stroke="#EF4444" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <polygon points="78,40 84,38 80,34" fill="#EF4444"/>
+    <text x="80" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#DC2626">Cursor jumps to top!</text>
+  </g>
+
+  <!-- AFTER section (right side) -->
+  <g transform="translate(460, 238)">
+    <rect width="160" height="120" rx="8" fill="#DCFCE7" stroke="#22C55E" stroke-width="1.5"/>
+    <text x="80" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#16A34A">AFTER (FIXED)</text>
+    <!-- Mini page with cursor staying -->
+    <rect x="20" y="32" width="120" height="60" rx="3" fill="white" stroke="#DFE1E6"/>
+    <rect x="28" y="40" width="60" height="4" rx="1" fill="#DFE1E6"/>
+    <rect x="28" y="48" width="50" height="4" rx="1" fill="#DFE1E6"/>
+    <rect x="28" y="56" width="70" height="4" rx="1" fill="#DFE1E6"/>
+    <rect x="28" y="64" width="40" height="4" rx="1" fill="#DFE1E6"/>
+    <rect x="28" y="72" width="55" height="4" rx="1" fill="#DFE1E6"/>
+    <rect x="28" y="80" width="65" height="4" rx="1" fill="#DFE1E6"/>
+    <!-- Click point at bottom with checkmark -->
+    <circle cx="100" cy="80" r="6" fill="#22C55E" opacity="0.3"/>
+    <text x="100" y="83" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#16A34A">click</text>
+    <!-- Cursor stays in place -->
+    <line x1="100" y1="76" x2="100" y2="84" stroke="#2563EB" stroke-width="2"/>
+    <text x="80" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#16A34A">Cursor stays in place</text>
+  </g>
+
+  <!-- Extension badge -->
+  <g transform="translate(554, 6)">
+    <rect width="76" height="24" rx="4" fill="#2563EB"/>
+    <text x="38" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="white">SCROLL FIX</text>
+  </g>
+</svg>
