@@ -1,5 +1,5 @@
 // Confluence Scroll Fix - content script
-// Detects Confluence pages and injects the fix into page context
+// Detects Confluence editor pages and injects the fix into page context
 
 function isConfluence() {
   return (
@@ -10,9 +10,13 @@ function isConfluence() {
   );
 }
 
+function isEditorPage() {
+  return /editpage|resumedraft|createpage/.test(location.pathname + location.search);
+}
+
 function inject() {
   if (!isConfluence()) return;
-  // Avoid double-injection
+  if (!isEditorPage() && !document.getElementById('wysiwygTextarea_ifr')) return;
   if (document.querySelector('script[data-conffix]')) return;
 
   var script = document.createElement('script');
@@ -22,14 +26,16 @@ function inject() {
   (document.head || document.documentElement).appendChild(script);
 }
 
-// Run on page load
-inject();
+// Only run on Confluence pages
+if (isConfluence()) {
+  inject();
 
-// Also watch for SPA-style navigation in Confluence
-var lastUrl = location.href;
-new MutationObserver(function () {
-  if (location.href !== lastUrl) {
-    lastUrl = location.href;
-    setTimeout(inject, 1000);
-  }
-}).observe(document.body || document.documentElement, { subtree: true, childList: true });
+  // Watch for SPA-style navigation only on Confluence
+  var lastUrl = location.href;
+  new MutationObserver(function () {
+    if (location.href !== lastUrl) {
+      lastUrl = location.href;
+      setTimeout(inject, 1000);
+    }
+  }).observe(document.body || document.documentElement, { subtree: true, childList: true });
+}
